@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import classicBurgerAsset from "@/assets/classic-burger.webp.asset.json";
 
 export function ElChLogo({ size = "md" }: { size?: "sm" | "md" | "lg" }) {
   const classes =
@@ -70,17 +69,21 @@ export function ClassicBurgerPoster() {
           data-motif-revealed={revealed ? "true" : "false"}
         >
           <div className="relative z-10 border-2 border-ink bg-cream p-2 sm:p-3">
-            <img
-              src={classicBurgerAsset.url}
-              alt="Classic Burger real de El CH* con pan pretzel, carne de res, cheddar, tocineta y lechuga"
-              width={1520}
-              height={1143}
-              loading="eager"
-              fetchPriority="high"
-              decoding="async"
-              className="aspect-[1520/1143] w-full object-contain"
-              data-testid="classic-burger-photo"
-            />
+            <div className="relative aspect-[336/252] overflow-hidden">
+              {/* Show the photo area of the original 418 × 720 menu page. */}
+              <img
+                src="/subida-b9e2408e.png"
+                alt="Classic Burger de El CH* con pan pretzel, cheddar, tocineta y lechuga"
+                width={418}
+                height={720}
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
+                className="absolute h-auto max-w-none"
+                style={{ width: "124.405%", left: "-11.905%", top: "-145.635%" }}
+                data-testid="classic-burger-photo"
+              />
+            </div>
           </div>
         </div>
 
