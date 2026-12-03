@@ -110,7 +110,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/asterisco-el-ch.png", type: "image/png", sizes: "64x64" },
+      { rel: "icon", href: "/flor-el-ch.png", type: "image/png", sizes: "128x128" },
     ],
   }),
   shellComponent: RootShell,
